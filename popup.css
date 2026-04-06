@@ -1,0 +1,182 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    width: 320px;
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 10px;
+}
+
+.header h2 {
+    margin: 0 0 5px 0;
+    color: #58a6ff;
+    font-size: 20px;
+}
+
+.header p {
+    margin: 0;
+    font-size: 12px;
+    color: #8b949e;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #010409;
+    border: 1px solid #30363d;
+    color: #c9d1d9;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #58a6ff;
+}
+
+small {
+    display: block;
+    margin-top: 4px;
+    font-size: 11px;
+    color: #8b949e;
+}
+
+button {
+    width: 100%;
+    background-color: #238636;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #2ea043;
+}
+
+.status {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 13px;
+    background-color: #1f6feb26;
+    color: #58a6ff;
+    border: 1px solid #1f6feb;
+    transition: opacity 0.3s;
+}
+
+.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* --- NEW STYLES FOR ONBOARDING --- */
+
+.view {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Hide views cleanly */
+.view.hidden {
+    display: none;
+}
+
+.guide-box {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.guide-box h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #e6edf3;
+}
+
+.guide-box ol {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 13px;
+    color: #8b949e;
+    line-height: 1.5;
+}
+
+.guide-box li {
+    margin-bottom: 8px;
+}
+
+.guide-box strong, .guide-box i {
+    color: #c9d1d9;
+}
+
+/* Links in popup must open in new tab (handled in HTML) */
+a {
+    color: #58a6ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.primary-btn {
+    width: 100%;
+    background-color: #238636;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.primary-btn:hover {
+    background-color: #2ea043;
+}
+
+.text-btn {
+    width: 100%;
+    background: none;
+    color: #8b949e;
+    border: none;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.text-btn:hover {
+    color: #58a6ff;
+    text-decoration: underline;
+}
