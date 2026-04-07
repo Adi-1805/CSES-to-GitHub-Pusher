@@ -64,7 +64,7 @@ async function updateReadme(problemName, category, filePath, languageName, creds
     let readmeSha = null;
     
     // Default template if no README exists at all
-    let currentReadme = `# 🏆 CSES Solutions\n\nMy accepted solutions to the [CSES Problem Set](https://cses.fi/problemset/), automatically synced via a custom Chrome Extension.\n`;
+    let currentReadme = `# 🏆 CSES Solutions\n\nMy accepted solutions to the [CSES Problem Set](https://cses.fi/problemset/), automatically synced via Extension: CSES Pusher.\n`;
 
     try {
         const getResponse = await fetch(readmeUrl, {
