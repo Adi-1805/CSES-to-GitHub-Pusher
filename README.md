@@ -1,4 +1,5 @@
-# CSES to GitHub Pusher
+# [CSES to GitHub Pusher](https://chromewebstore.google.com/detail/cses-to-github-pusher/pbnmponeodffadeebonldhlobemekdam)
+
 
 A Chrome extension that automatically pushes your accepted CSES Problem Set solutions to a GitHub repository, keeping your solutions organized and version-controlled.
 
